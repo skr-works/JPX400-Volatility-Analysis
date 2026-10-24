@@ -6,3 +6,4 @@ html5lib
 beautifulsoup4
 google-generativeai
 jpholiday
+certifi>=2026.10.19
